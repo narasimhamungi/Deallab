@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "deallab"
 version = "0.1.0"
-description = "M&A transaction model: sources & uses, purchase accounting, synergies, pro-forma accretion/dilution and sponsor-style returns, with the accounting and economic verdicts kept structurally separate."
+description = "Merger model of J&J's acquisition of Abiomed: sources and uses, purchase accounting, pro-forma EPS and the premium, built from filings."
 requires-python = ">=3.10"
 dependencies = [
     "valuationlab @ git+https://github.com/narasimhamungi/valuationlab.git@v0.2.0",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff>=0.4"]
+dev = ["pytest>=8.0", "ruff>=0.4", "matplotlib>=3.7"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
