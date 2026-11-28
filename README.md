@@ -219,7 +219,7 @@ value-destroying acquisition: successful in guidance, a goodwill impairment late
   `TypeError` if handed a list, because ValuationLab measured that pooling is wrong:
   J&J/Actelion at 12.3x EV/Revenue and BMS/Celgene at 4.8x sit in the same tier, 2.5x
   apart.
-- **Testing**, pytest, 176 tests. Expected values are computed by hand in the test and
+- **Testing**, pytest. Expected values are computed by hand in the test and
   compared, not snapshotted from the code's own output.
 
 ## How it works
@@ -305,7 +305,7 @@ python scripts/check_inputs.py      # collection status for the real deal
 python scripts/run_trellis_jnj.py   # buyer forecast (needs TRELLIS_USER_AGENT + network)
 python scripts/run_jnj_abiomed.py   # the J&J/Abiomed model, all financing scenarios
 python scripts/demo_mechanics.py    # end-to-end run on the synthetic fixture
-python -m pytest -q                 # 176 tests
+python -m pytest -q
 python scripts/build_overview.py    # rebuild docs/overview.pdf from the saved run
 ```
 
