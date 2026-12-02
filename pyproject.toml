@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Merger model of J&J's acquisition of Abiomed: sources and uses, purchase accounting, pro-forma EPS and the premium, built from filings."
 requires-python = ">=3.10"
 dependencies = [
-    "valuationlab @ git+https://github.com/narasimhamungi/valuationlab.git@v0.2.0",
+    "valuationlab @ git+https://github.com/narasimhamungi/dcf-comps-valuation.git@v0.2.0",
 ]
 
 [project.optional-dependencies]

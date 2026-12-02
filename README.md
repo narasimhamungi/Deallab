@@ -1,12 +1,12 @@
 # J&J's acquisition of Abiomed: merger model
 
-[![CI](https://github.com/narasimhamungi/Deallab/actions/workflows/tests.yml/badge.svg)](https://github.com/narasimhamungi/Deallab/actions/workflows/tests.yml)
+[![CI](https://github.com/narasimhamungi/jnj-abiomed-merger-model/actions/workflows/tests.yml/badge.svg)](https://github.com/narasimhamungi/jnj-abiomed-merger-model/actions/workflows/tests.yml)
 
 A merger model of Johnson & Johnson's 2022 acquisition of Abiomed, built from both companies' 8-K and 10-K filings. It reports the accounting answer (pro-forma EPS, adjusted and GAAP) and the economic answer (what the premium buys) separately, because a deal can pass one and fail the other.
 
 On the sourced deal file, year-one adjusted EPS is -0.85% with all-cash funding, inside J&J's "slightly dilutive to neutral" guidance; with new debt it falls outside. Derived goodwill lands 4.9% below J&J's disclosed $11.1bn without being fitted to it. $7.4bn of the $18.0bn price, 41%, is not explained by any identified synergy.
 
-The J&J forecast comes from [Trellis](https://github.com/narasimhamungi/trellis) via [ValuationLab](https://github.com/narasimhamungi/valuationlab), installed as packages. The Python package here is `deallab`.
+The J&J forecast comes from [sec-three-statement-model](https://github.com/narasimhamungi/sec-three-statement-model) via [dcf-comps-valuation](https://github.com/narasimhamungi/dcf-comps-valuation), installed as packages. The Python package here is `deallab`.
 
 [![One-page overview](docs/overview.png)](docs/overview.pdf)
 

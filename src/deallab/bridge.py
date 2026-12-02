@@ -51,7 +51,7 @@ def _require(module: str):
         raise UpstreamUnavailable(
             f"{module} is not installed. DealLab consumes ValuationLab as a package "
             f"(which consumes Trellis): pip install "
-            f"git+https://github.com/narasimhamungi/valuationlab.git") from e
+            f"git+https://github.com/narasimhamungi/dcf-comps-valuation.git") from e
     import sys
     return sys.modules[module]
 

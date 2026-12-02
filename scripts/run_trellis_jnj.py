@@ -41,7 +41,7 @@ def main() -> int:
         )
     except ImportError as e:
         print(f"Trellis is not installed: {e}")
-        print("pip install git+https://github.com/narasimhamungi/trellis.git")
+        print("pip install git+https://github.com/narasimhamungi/sec-three-statement-model.git")
         return 1
 
     profile = get_profile(JNJ_CIK)
